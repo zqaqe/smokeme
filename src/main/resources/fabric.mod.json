@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "smokeme_jei",
+	"version": "${version}",
+	"name": "Smoke Me JEI",
+	"description": "Shows every Smoke Me cigarette sort and its crafting recipe in JEI.",
+	"authors": ["zqaqe"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"jei_mod_plugin": ["ru.smokeme.jei.SmokeMeJeiPlugin"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"smokebreak": "*"
+	},
+	"suggests": {
+		"jei": "*"
+	}
+}
